@@ -1,0 +1,19 @@
+{
+  "name": "lab04af",
+  "version": "1.0.0",
+  "description": "lab04submission",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanda258/Lab04AF.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sanda258/Lab04AF/issues"
+  },
+  "homepage": "https://github.com/Sanda258/Lab04AF#readme"
+}
